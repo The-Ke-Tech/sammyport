@@ -1,26 +1,176 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ---------- THEMES ---------- */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #05070d;
+  --text-main: #ffffff;
+  --text-soft: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-faint: #64748b;
+  --accent: #67e8f9;
+  --accent2: #c4b5fd;
+  --surface: rgba(11, 16, 32, 0.85);
+  --nav: rgba(5, 7, 13, 0.75);
+  --card: rgba(255, 255, 255, 0.04);
+  --line: rgba(255, 255, 255, 0.1);
+  --tint: rgba(255, 255, 255, 0.05);
+  --track: rgba(255, 255, 255, 0.1);
+  --g1: #22d3ee;
+  --g2: #a78bfa;
+  --g3: #f472b6;
+  --grid: rgba(34, 211, 238, 0.06);
 }
 
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f1f5f9;
+  --text-main: #0f172a;
+  --text-soft: #1e293b;
+  --text-muted: #475569;
+  --text-faint: #64748b;
+  --accent: #0e7490;
+  --accent2: #6d28d9;
+  --surface: rgba(255, 255, 255, 0.92);
+  --nav: rgba(255, 255, 255, 0.8);
+  --card: rgba(255, 255, 255, 0.8);
+  --line: rgba(15, 23, 42, 0.12);
+  --tint: rgba(15, 23, 42, 0.05);
+  --track: rgba(15, 23, 42, 0.12);
+  --g1: #0891b2;
+  --g2: #7c3aed;
+  --g3: #db2777;
+  --grid: rgba(8, 145, 178, 0.1);
+}
+
+/* makes classes like text-main, text-muted, bg-nav, border-line work */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-main: var(--text-main);
+  --color-soft: var(--text-soft);
+  --color-muted: var(--text-muted);
+  --color-faint: var(--text-faint);
+  --color-accent: var(--accent);
+  --color-accent2: var(--accent2);
+  --color-surface: var(--surface);
+  --color-nav: var(--nav);
+  --color-tint: var(--tint);
+  --color-track: var(--track);
+  --color-line: var(--line);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+html { scroll-behavior: smooth; }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text-soft);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  transition: background 0.4s, color 0.4s;
 }
+
+.font-mono-tech { font-family: var(--font-mono), monospace; }
+::selection { background: rgba(34, 211, 238, 0.35); }
+
+/* ---------- animations ---------- */
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes gradient-shift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.6); }
+  70% { box-shadow: 0 0 0 18px rgba(34, 211, 238, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 211, 238, 0); }
+}
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes blob {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, -30px) scale(1.15); }
+  66% { transform: translate(-30px, 30px) scale(0.9); }
+}
+@keyframes shine { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@keyframes spin-in { from { transform: rotate(-90deg) scale(0.5); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.animate-float { animation: float 5s ease-in-out infinite; }
+.animate-blob { animation: blob 14s ease-in-out infinite; }
+.cursor-blink { animation: blink 1s step-end infinite; }
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--g1), var(--g2), var(--g3), var(--g1));
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-shift 6s ease infinite;
+}
+
+/* ---------- glow card ---------- */
+.glow-card {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+  border-radius: 1rem;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s, background 0.4s;
+}
+.glow-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 0 30px rgba(34, 211, 238, 0.25), inset 0 0 20px rgba(34, 211, 238, 0.05);
+}
+
+/* ---------- glow buttons ---------- */
+.btn-glow {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+.btn-glow:hover { transform: translateY(-3px) scale(1.03); }
+.btn-glow:active { transform: scale(0.97); }
+.btn-glow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: translateX(-100%);
+}
+.btn-glow:hover::after { animation: shine 0.8s; }
+
+.btn-primary {
+  color: #04121a;
+  background: linear-gradient(90deg, #22d3ee, #a78bfa);
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.45);
+}
+.btn-primary:hover { box-shadow: 0 0 35px rgba(167, 139, 250, 0.7); }
+
+.btn-outline {
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  background: var(--tint);
+}
+.btn-outline:hover { box-shadow: 0 0 25px rgba(34, 211, 238, 0.5); }
+
+/* ---------- theme toggle icons ---------- */
+.icon-sun { display: inline-block; animation: spin-in 0.4s; }
+.icon-moon { display: none; }
+[data-theme="light"] .icon-sun { display: none; }
+[data-theme="light"] .icon-moon { display: inline-block; animation: spin-in 0.4s; }
+
+/* ---------- reveal on scroll ---------- */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.show { opacity: 1; transform: none; }
+
+/* ---------- tech grid ---------- */
+.grid-bg {
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
+
+.pulse-ring { animation: pulse-ring 2s infinite; }
