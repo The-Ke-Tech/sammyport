@@ -3,10 +3,12 @@ type Project = {
   description: string;
   tags: string[];
   github: string;
-  live: string;
+  live?: string;
 };
 
 export default function ProjectCard({ p }: { p: Project }) {
+  const hasLive = p.live && p.live !== "#";
+
   return (
     <div className="glow-card flex h-full flex-col p-6">
       <div className="mb-4 text-3xl">🚀</div>
@@ -14,18 +16,33 @@ export default function ProjectCard({ p }: { p: Project }) {
       <p className="mb-4 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>
       <div className="mb-5 flex flex-wrap gap-2">
         {p.tags.map((t) => (
-          <span key={t} className="font-mono-tech rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs text-accent">
+          <span
+            key={t}
+            className="font-mono-tech rounded-full border border-accent bg-tint px-3 py-1 text-xs text-accent"
+          >
             {t}
           </span>
         ))}
       </div>
       <div className="flex gap-4 text-sm font-medium">
-        <a href={p.github} target="_blank" rel="noopener noreferrer" className="text-accent hover:text-main hover:drop-shadow-[0_0_8px_#22d3ee]">
+        <a
+          href={p.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-accent hover:text-main hover:drop-shadow-[0_0_8px_#22d3ee]"
+        >
           GitHub ↗
         </a>
-        <a href={p.live} target="_blank" rel="noopener noreferrer" className="text-accent2 hover:text-main hover:drop-shadow-[0_0_8px_#a78bfa]">
-          
-        </a>
+        {hasLive && (
+          <a
+            href={p.live}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent2 hover:text-main hover:drop-shadow-[0_0_8px_#a78bfa]"
+          >
+            Live Demo ↗
+          </a>
+        )}
       </div>
     </div>
   );
