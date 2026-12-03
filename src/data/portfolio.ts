@@ -1,12 +1,12 @@
 export const profile = {
-  name: "Sammy",
-  fullName: "Sammy Your Surname",
+  name: "Samwel Omolo",
+  fullName: "Samwel Kasamani Omolo",
   roles: ["IT Graduate", "Full-Stack Developer", "Problem Solver", "Tech Enthusiast"],
   tagline:
     "I build fast, modern web experiences with Next.js, React and TypeScript, and I love turning ideas into working products.",
   about:
     "I'm a recent Information Technology graduate passionate about software development, cloud and cybersecurity. I enjoy learning new tools, building real projects and collaborating with teams to solve practical problems.",
-  location: "Your City, Country",
+  location: "Kaimosi, Vihiga County",
   email: "you@example.com",
   github: "https://github.com/yourusername",
   linkedin: "https://linkedin.com/in/yourusername",
@@ -85,17 +85,17 @@ export const experience = [
 export const education = [
   {
     role: "BSc. Information Technology",
-    company: "Your University",
-    period: "2022 - 2026",
+    company: "Kaimosi Friends University",
+    period: "2021 - 2026",
     points: ["Relevant units: Data Structures, Databases, Web Development, Networking, Cybersecurity."],
   },
 ];
 
 export const certifications = [
-  { title: "Google IT Support Professional", issuer: "Coursera / Google", date: "2025", icon: "🎓", url: "#" },
-  { title: "CCNA: Introduction to Networks", issuer: "Cisco", date: "2025", icon: "🌐", url: "#" },
-  { title: "Meta Front-End Developer", issuer: "Coursera / Meta", date: "2025", icon: "⚛️", url: "#" },
-  { title: "AWS Cloud Practitioner", issuer: "Amazon Web Services", date: "2026", icon: "☁️", url: "#" },
-  { title: "Cybersecurity Fundamentals", issuer: "IBM / SkillsBuild", date: "2025", icon: "🔐", url: "#" },
-  { title: "Python for Everybody", issuer: "University of Michigan", date: "2024", icon: "🐍", url: "#" },
+  { title: "Google IT Support Professional", issuer: "Coursera / Google", date: "2025", icon: "🎓", url: "#", file: "/certs/google-it.pdf" },
+  { title: "CCNA: Introduction to Networks", issuer: "Cisco", date: "2025", icon: "🌐", url: "#", file: "/certs/ccna.jpg" },
+  { title: "Meta Front-End Developer", issuer: "Coursera / Meta", date: "2025", icon: "⚛️", url: "#", file: "/certs/meta-frontend.jpg" },
+  { title: "AWS Cloud Practitioner", issuer: "Amazon Web Services", date: "2026", icon: "☁️", url: "#", file: "/certs/aws.pdf" },
+  { title: "Cybersecurity Fundamentals", issuer: "IBM / SkillsBuild", date: "2025", icon: "🔐", url: "#", file: "/certs/ibm-cyber.jpg" },
+  { title: "Python for Everybody", issuer: "University of Michigan", date: "2024", icon: "🐍", url: "#", file: "/certs/python.pdf" },
 ];
