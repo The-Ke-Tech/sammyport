@@ -1,12 +1,13 @@
 export const profile = {
   name: "Samwel Omolo",
   fullName: "Samwel Kasamani Omolo",
-  roles: ["IT Graduate", "Full-Stack Developer", "Problem Solver", "Tech Enthusiast"],
+  roles: ["IT Graduate", "Full-Stack Developer", "IT operations", "troubleshooting hardware and software issues", "Problem Solver", "Tech Enthusiast"],
   tagline:
-    "I build fast, modern web experiences with Next.js, React and TypeScript, and I love turning ideas into working products.",
+    "I provide reliable IT support with strong skills in hardware and software troubleshooting, network diagnostics, and hands-on system fixes, and I love turning technical problems into working solutions.",
   about:
-    "I'm a recent Information Technology graduate passionate about software development, cloud and cybersecurity. I enjoy learning new tools, building real projects and collaborating with teams to solve practical problems.",
-  location: "Kaimosi, Vihiga County",
+    "I'm a recent Information Technology graduate passionate about IT support, hardware and software troubleshooting, network troubleshooting, and hands-on IT work. I enjoy diagnosing issues, fixing systems, learning new tools, and helping teams resolve practical technical problems.",
+    location:"Kaimosi, Vihiga County",
+     
   email: "you@example.com",
   github: "https://github.com/yourusername",
   linkedin: "https://linkedin.com/in/yourusername",
@@ -38,33 +39,33 @@ export const skills = [
 
 export const projects = [
   {
-    title: "Student Management System",
+    title: "KAFUCES",
     description: "A full-stack web app for managing students, courses and results with role-based login.",
-    tags: ["Next.js", "TypeScript", "MySQL"],
+    tags: ["Java", "TypeScript", "Firebase"],
     github: "https://github.com/yourusername/project-one",
-    live: "#",
+    
   },
   {
-    title: "Smart Inventory Tracker",
-    description: "Dashboard that tracks stock levels in real time with charts and low-stock alerts.",
-    tags: ["React", "Tailwind", "Node.js"],
+    title: "Expense Tracker",
+    description: "Mobile App that tracks expenses in real time with charts and low-budget alerts.",
+    tags: ["Java", "TailwindCSS", "Firebase"],
     github: "https://github.com/yourusername/project-two",
-    live: "#",
+   
   },
   {
-    title: "Network Monitoring Tool",
-    description: "Lightweight tool that scans devices on a LAN and reports uptime and latency.",
-    tags: ["Python", "Networking", "Linux"],
+    title: "E-Commerce Website",
+    description: "Full stack e-commerce platform with user authentication and payment integration.",
+    tags: ["React", "Tailwind CSS", "Node.js", "PostgreSQL"],
     github: "https://github.com/yourusername/project-three",
-    live: "#",
+    
   },
 ];
 
 export const experience = [
   {
     role: "IT Intern",
-    company: "Company Name",
-    period: "May 2026 - Present",
+    company: "Bukura ....",
+    period: "May 2026 - Aug 2026",
     points: [
       "Supported daily IT operations, troubleshooting hardware and software issues.",
       "Helped build an internal web tool that saved the team several hours a week.",
@@ -74,10 +75,11 @@ export const experience = [
   {
     role: "Freelance Web Developer",
     company: "Self-employed",
-    period: "2025 - 2026",
+    period: "2024 - present",
     points: [
       "Designed and delivered responsive websites for small businesses.",
       "Used React and Tailwind CSS to build fast, clean interfaces.",
+      "Designed and delivered functional mobile applications for small businesses.",
     ],
   },
 ];

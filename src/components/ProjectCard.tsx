@@ -24,7 +24,7 @@ export default function ProjectCard({ p }: { p: Project }) {
           GitHub ↗
         </a>
         <a href={p.live} target="_blank" rel="noopener noreferrer" className="text-accent2 hover:text-main hover:drop-shadow-[0_0_8px_#a78bfa]">
-          Live Demo ↗
+          
         </a>
       </div>
     </div>

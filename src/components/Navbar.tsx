@@ -20,7 +20,7 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-nav backdrop-blur-xl">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <Link href="/" className="font-mono-tech text-xl font-bold text-accent drop-shadow-[0_0_10px_rgba(34,211,238,0.6)]">
-          &lt;Sammy<span className="text-accent2">Port</span>/&gt;
+          &lt;Sam<span className="text-accent2">Portfolio</span>/&gt;
         </Link>
 
         <ul className="hidden items-center gap-1 md:flex">
