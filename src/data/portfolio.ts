@@ -82,6 +82,18 @@ export const experience = [
       "Designed and delivered functional mobile applications for small businesses.",
     ],
   },
+
+   {
+    role: "Cluster Leader SunKing | Makanda Cluster (Serem HQ)",
+    company: "Sun King / Greenlight Planet Company",
+    period: "2026 May - present",
+    points: [
+      "Coordinated customer support and post-sale follow-ups, ensuring product enquiries and technical service requests were addressed promptly.",
+
+"Diagnosed solar-system faults and coached customers and field agents through structured troubleshooting and practical resolution steps",
+
+    ],
+  },
 ];
 
 export const education = [
