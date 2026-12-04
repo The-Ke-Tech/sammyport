@@ -118,7 +118,7 @@ export const certifications = [
   { title: "Python for Everybody", issuer: "University of Michigan", date: "2024", icon: "🐍", url: "#", file: "/certs/python.pdf" },
 ];
 export const paywall = {
-  enabled: true,            // set to false after you've been paid
+  enabled: false,            // set to false after you've been paid
   delaySeconds: 15,
   photo: "/acc.avif",    // use the same photo name you used in the hero
   amount: "KES 300",      // change to your amount
@@ -127,7 +127,7 @@ export const paywall = {
   whatsapp: "https://wa.me/254701804627", // same number, international format
 };
 export const cvPaywall = {
-  enabled: true,              // set to false after the CV is paid for
+  enabled: false,              // set to false after the CV is paid for
   amount: "KES 500",          // change to your CV amount
   mpesaNumber: paywall.mpesaNumber,
   accountName: paywall.accountName,
