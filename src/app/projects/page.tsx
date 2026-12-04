@@ -3,6 +3,7 @@ import SectionTitle from "@/components/SectionTitle";
 import ProjectCard from "@/components/ProjectCard";
 import { projects } from "@/data/portfolio";
 
+
 export const metadata = { title: "Projects | Sammy" };
 
 export default function ProjectsPage() {

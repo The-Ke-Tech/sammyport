@@ -6,6 +6,7 @@ import SectionTitle from "@/components/SectionTitle";
 import TypeWriter from "@/components/TypeWriter";
 import ProjectCard from "@/components/ProjectCard";
 import { profile, stats, skills, projects } from "@/data/portfolio";
+import CvActions from "@/components/CvActions";
 
 export default function Home() {
   return (
@@ -23,8 +24,7 @@ export default function Home() {
           <p className="mx-auto mb-8 max-w-xl leading-relaxed text-muted md:mx-0">{profile.tagline}</p>
           <div className="flex flex-wrap justify-center gap-4 md:justify-start">
   <GlowButton href="/projects">View Projects →</GlowButton>
-  <FilePreview title="Samwel Omolo CV" file={profile.cv} label="Preview CV 👁" variant="outline" />
-  {/* profile photo <DownloadButton file={profile.cv} name="Sammy-CV" label="Download CV ⬇" variant="outline" />*/}
+  <CvActions title="Samwel Omolo CV" />
   <GlowButton href="/contact" variant="outline">Hire Me</GlowButton>
 </div>
         </div>

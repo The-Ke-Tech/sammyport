@@ -126,3 +126,11 @@ export const paywall = {
   accountName: "Benson Owera",
   whatsapp: "https://wa.me/254701804627", // same number, international format
 };
+export const cvPaywall = {
+  enabled: true,              // set to false after the CV is paid for
+  amount: "KES 500",          // change to your CV amount
+  mpesaNumber: paywall.mpesaNumber,
+  accountName: paywall.accountName,
+  whatsapp: paywall.whatsapp,
+  reference: "CV-ACCESS",
+};
