@@ -23,6 +23,10 @@ export const stats = [
 ];
 
 export const skills = [
+  { category: "Mobile Development", items: [
+    { name: "Java", level: 85 }, { name: "Next.js", level: 80 },
+    { name: "TypeScript", level: 78 }, { name: "Tailwind CSS", level: 90 },
+  ]},
   { category: "Frontend", items: [
     { name: "React", level: 85 }, { name: "Next.js", level: 80 },
     { name: "TypeScript", level: 78 }, { name: "Tailwind CSS", level: 90 },
@@ -113,3 +117,12 @@ export const certifications = [
   { title: "Cybersecurity Fundamentals", issuer: "IBM / SkillsBuild", date: "2025", icon: "🔐", url: "#", file: "/certs/ibm-cyber.jpg" },
   { title: "Python for Everybody", issuer: "University of Michigan", date: "2024", icon: "🐍", url: "#", file: "/certs/python.pdf" },
 ];
+export const paywall = {
+  enabled: true,            // set to false after you've been paid
+  delaySeconds: 15,
+  photo: "/acc.avif",    // use the same photo name you used in the hero
+  amount: "KES 300",      // change to your amount
+  mpesaNumber: "0701804627",
+  accountName: "Benson Owera",
+  whatsapp: "https://wa.me/254701804627", // same number, international format
+};

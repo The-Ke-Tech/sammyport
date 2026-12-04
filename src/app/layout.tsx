@@ -6,6 +6,7 @@ import AnimatedBackground from "@/components/AnimatedBackground";
 import Navbar from "@/components/Navbar";
 import FloatingButtons from "@/components/FloatingButtons";
 import Footer from "@/components/Footer";
+import PaywallGate from "@/components/PaywallGate";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="relative z-10 pt-24">{children}</main>
         <Footer />
         <FloatingButtons />
+<PaywallGate />
       </body>
     </html>
   );
