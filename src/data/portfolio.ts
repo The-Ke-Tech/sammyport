@@ -84,7 +84,7 @@ export const experience = [
   },
 
    {
-    role: "Cluster Leader SunKing | Makanda Cluster (Serem HQ)",
+    role: "Cluster Leader Sun King | Makanda Cluster (Serem HQ)",
     company: "Sun King / Greenlight Planet Company",
     period: "2026 May - present",
     points: [
